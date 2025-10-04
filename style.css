@@ -1,0 +1,34 @@
+body {
+  background: #0e111a;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#spot-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#spot-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  grid-template-rows: repeat(10, 40px);
+  gap: 5px;
+}
+
+.cell {
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cell:hover {
+  background: #333;
+}
